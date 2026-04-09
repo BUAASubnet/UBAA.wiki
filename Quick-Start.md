@@ -67,11 +67,11 @@ Windows:
 
 ## 首次开发建议
 
-1. 先看 [架构总览](./Architecture-Overview.md)。
+1. 先看 [架构总览](./Architecture-Overview)。
 2. 再看你要改的模块：
-   - UI 改动：[`composeApp`](./Module-ComposeApp.md)
-   - 接口/DTO：[`shared`](./Module-Shared.md)
-   - 后端逻辑：[`server`](./Module-Server.md)
+   - UI 改动：[`composeApp`](./Module-ComposeApp)
+   - 接口/DTO：[`shared`](./Module-Shared)
+   - 后端逻辑：[`server`](./Module-Server)
 3. 开始前执行最小验证命令：
 
 ```bash

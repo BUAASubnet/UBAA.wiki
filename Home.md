@@ -16,19 +16,19 @@
 
 ## 推荐阅读路径
 
-- **先跑起来：** [快速开始](./Quick-Start.md) -> [配置说明](./Configuration.md)
-- **理解全局：** [架构总览](./Architecture-Overview.md)
+- **先跑起来：** [快速开始](./Quick-Start) -> [配置说明](./Configuration)
+- **理解全局：** [架构总览](./Architecture-Overview)
 - **按模块开发：**
-  - [shared 模块指南](./Module-Shared.md)
-  - [composeApp 模块指南](./Module-ComposeApp.md)
-  - [server 模块指南](./Module-Server.md)
+  - [shared 模块指南](./Module-Shared)
+  - [composeApp 模块指南](./Module-ComposeApp)
+  - [server 模块指南](./Module-Server)
 - **接口与质量：**
-  - [API 契约](./API-Contracts.md)
-  - [测试与质量](./Testing-and-Quality.md)
-  - [编码规范](./Coding-Standards.md)
+  - [API 契约](./API-Contracts)
+  - [测试与质量](./Testing-and-Quality)
+  - [编码规范](./Coding-Standards)
 - **发布部署与排障：**
-  - [发布与部署](./Release-and-Deployment.md)
-  - [常见问题](./Troubleshooting.md)
+  - [发布与部署](./Release-and-Deployment)
+  - [常见问题](./Troubleshooting)
 
 ## 新功能开发最短路径
 
