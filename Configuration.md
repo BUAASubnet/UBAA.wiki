@@ -23,13 +23,13 @@
 
 | 变量 | 默认值 | 说明 |
 | :--- | :--- | :--- |
-| `API_ENDPOINT` | `http://localhost:5432` | 客户端构建时写入 `BuildKonfig.API_ENDPOINT` |
+| `API_ENDPOINT` | `https://ubaa.mofrp.top` | 客户端构建时写入 `BuildKonfig.API_ENDPOINT` |
 | `SERVER_PORT` | `5432` | 后端监听端口 |
 | `SERVER_BIND_HOST` | `0.0.0.0` | 后端绑定地址 |
 | `UPDATE_DOWNLOAD_URL` | GitHub Releases | 客户端版本不一致时的下载地址 |
 | `JWT_SECRET` | 无安全默认值 | 多节点必须保持一致 |
 | `USE_VPN` | `false` | 是否启用 WebVPN URL 转写 |
-| `INSTANCE_ID` | `ubaa-server-1` | 节点标识（日志/Metrics） |
+| `INSTANCE_ID` | `ubaa-server-1` | 节点标识；未设置时回退到 `HOSTNAME`，再回退到 JVM 名称 |
 | `ENABLE_FORWARDED_HEADERS` | `true` | 是否信任 `X-Forwarded-*` |
 | `CORS_ALLOWED_ORIGINS` | 空 | 逗号分隔白名单；`*` 表示放开 |
 | `ACCESS_TOKEN_TTL_MINUTES` | `30` | access token TTL |

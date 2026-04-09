@@ -13,11 +13,11 @@
 
 | 方法 | 路径 | 说明 |
 | :--- | :--- | :--- |
-| `POST` | `/api/v1/auth/preload` | 预加载登录状态（clientId） |
-| `POST` | `/api/v1/auth/login` | CAS/SSO 登录 |
-| `POST` | `/api/v1/auth/refresh` | refresh token 换新 token 对 |
+| `POST` | `/api/v1/auth/preload` | 预加载登录状态，Body: `LoginPreloadRequest(clientId)` |
+| `POST` | `/api/v1/auth/login` | CAS/SSO 登录，Body: `LoginRequest(username, password, captcha?, execution?, clientId)` |
+| `POST` | `/api/v1/auth/refresh` | refresh token 换新 token 对，Body: `TokenRefreshRequest(refreshToken)` |
 | `GET` | `/api/v1/auth/captcha/{captchaId}` | 获取验证码图片 |
-| `GET` | `/api/v1/app/version` | 客户端版本与服务端版本对齐检查 |
+| `GET` | `/api/v1/app/version` | 客户端版本与服务端版本对齐检查，Query: `clientVersion`，返回 `AppVersionCheckResponse(serverVersion, aligned, downloadUrl, releaseNotes?)` |
 
 ## 需鉴权接口
 
@@ -28,7 +28,7 @@
 | 方法 | 路径 | 说明 |
 | :--- | :--- | :--- |
 | `GET` | `/api/v1/auth/status` | 查询会话状态 |
-| `POST` | `/api/v1/auth/logout` | 注销并失效会话 |
+| `POST` | `/api/v1/auth/logout` | 注销并失效会话（无请求体） |
 | `GET` | `/api/v1/user/info` | 获取用户资料 |
 
 ### 课表/考试
